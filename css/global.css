@@ -1,0 +1,64 @@
+/* Global Stylesheet for Thank You Business Gift */
+/* This file contains site-wide custom styles, CSS variable overrides, */
+/* utility classes, and overrides for Webflow/Tailwind conflicts */
+
+/* ============================================
+   CSS Custom Properties (Variables)
+   ============================================ */
+:root {
+  /* Brand colors - Using values from Webflow CSS */
+  --primary-color: var(--color-scheme-1--accent, #f0ebdc);
+  --secondary-color: var(--_primitives---colors--neutral-darker, #242321);
+  --accent-color: var(--_primitives---colors--ecru-white, #f0ebdc);
+  
+  /* Additional custom properties */
+  --transition-default: 0.2s ease-in-out;
+  --border-radius-default: var(--_ui-styles---radius--medium, 16px);
+}
+
+/* ============================================
+   Global Resets and Overrides
+   ============================================ */
+/* Add any global resets or overrides here */
+/* These will apply site-wide */
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+/* Custom utility classes not available in Tailwind */
+
+.container-custom {
+  /* Custom container styles if needed */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* ============================================
+   Webflow/Tailwind Conflict Overrides
+   ============================================ */
+/* Use this section to resolve conflicts between Webflow CSS and Tailwind CSS */
+/* Add specific overrides as needed */
+
+/* ============================================
+   Site-Wide Custom Styles
+   ============================================ */
+/* Add any site-wide custom styles here */
+
+/* ============================================
+   Component-Specific Overrides
+   ============================================ */
+/* Add component-specific overrides here if needed */
+
+/* ============================================
+   Responsive Utilities
+   ============================================ */
+/* Add custom responsive utilities if needed */
+
+/* ============================================
+   Print Styles (Optional)
+   ============================================ */
+@media print {
+  /* Add print-specific styles here if needed */
+}
+
